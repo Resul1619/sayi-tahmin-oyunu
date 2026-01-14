@@ -1,12 +1,4 @@
-"""
-1-100 arası sayı tutacak bilgisayar
-10 tahmin hakkı var kullanıcının
-tahminde:
--doğru mu oyun biter
--tahmin tutulan sayıdan büyüksa yanlış daha küçük
-- küçükse yanlış daha büyük
-- tahmin hakkı biterse game over... sayı x yazacak
-"""
+
 import random
 import json
 import datetime
@@ -124,4 +116,5 @@ while tahminHakki > 0:
          break
 
 if sys.platform=="win32":
+
     input("\n⏎ Çıkış yapmak için ENTER'a basın...")
